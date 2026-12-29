@@ -1,0 +1,27 @@
+{
+  "proxy": "",
+  "headless": true,
+  "userAgent": "",
+  "extraHeaders": {},
+  "idleCloseSeconds": 900,
+  "slots": [
+    {
+      "id": "slot-1",
+      "label": "Account A",
+      "email": "account-a@example.com",
+      "profile": "profiles/slot-1"
+    },
+    {
+      "id": "slot-2",
+      "label": "Account B",
+      "email": "account-b@example.com",
+      "profile": "profiles/slot-2"
+    },
+    {
+      "id": "slot-3",
+      "label": "Account C",
+      "email": "account-c@example.com",
+      "profile": "profiles/slot-3"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules/
+slots.json
+secrets.json
+profiles/
+locks/
+state/
+shots/
+*.log
+.env
+.DS_Store

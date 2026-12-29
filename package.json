@@ -1,0 +1,32 @@
+{
+  "name": "auth-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that brokers persistent, isolated browser sessions for multiple accounts, keeping cookies and credentials out of the model context.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "auth-mcp": "server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/selftest.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.2",
+    "playwright": "^1.65.1"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "playwright",
+    "authentication",
+    "oauth",
+    "google-sso",
+    "security-testing",
+    "ai-agent",
+    "browser-automation"
+  ]
+}
